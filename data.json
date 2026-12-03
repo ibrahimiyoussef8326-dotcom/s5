@@ -1,0 +1,12 @@
+[
+    {
+        "id":1,
+        "nom":"Clavier mécanique",
+        "prix":450
+    },
+    {
+        "id": 2,
+    "nom": "Souris sans fil",
+    "prix": 180
+    }
+]

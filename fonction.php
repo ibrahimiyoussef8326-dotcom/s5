@@ -22,3 +22,23 @@ function get_derniers_produits(){
  function get_categories(){
     return ['Chats', 'Chiens'];
  }
+
+
+
+
+ /*Lire et décoder un fichier avec file_get_contents et json_decode */
+ function get_produit() {
+    $fichier=__DIR__ . 'data.json';
+
+    if (!file_exists($fichier)){
+        return [];
+    }
+
+    $contenu_json= file_get_contents($fichier);
+    $produits=json_decode($contenu_json,true);
+    return is_array($produits) ? $produits : [];
+ }
+
+
+
+ 
