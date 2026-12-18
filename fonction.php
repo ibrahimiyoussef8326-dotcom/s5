@@ -27,20 +27,16 @@ function get_derniers_produits(){
 
 
  /*Lire et décoder un fichier avec file_get_contents et json_decode */
- function get_produit() {
-    $fichier=__DIR__ . 'data.json';
+function get_product(){
+    $files = __DIR__ . 'categorie.json';
 
-    if (!file_exists($fichier)){
-        return [];
+    if(!file_exists($files)){
+        return[];
     }
-
-    $contenu_json= file_get_contents($fichier);
-    $produits=json_decode($contenu_json,true);
-    return is_array($produits) ? $produits : [];
- }
-
-
-
+    $product=file_get_contents($files);
+    $categories=json_decode($files,true);
+    return is_array($categories)? $categories : [];
+}
 
 
 function get_derniers_articles(){
@@ -65,5 +61,4 @@ function get_derniers_articles(){
         ]
     ];
 }
-
  
