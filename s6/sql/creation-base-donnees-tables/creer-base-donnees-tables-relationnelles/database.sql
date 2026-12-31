@@ -34,3 +34,16 @@ constraint fk_article_categorie foreign key (categorie_id) references categorie(
 constraint fk_article_auteur foreign key (auteur_id) references auteurs(id) ON DELETE CASCADE
 
 );
+insert into  blog_n1.utilisateur(nom,prenom,email,mot_de_passe)
+values
+('youssef','ibrahimi','ibrahimiyouxxef42@gmail.com','9876'),
+('imran','ibra','imran2@gmail.com','1234'),
+('simo','himi','simo142@gmail.com','2014'),
+('adam','alami','adamalami52@gmail.com','2020'),
+('ayoub','khlinsi','khlinsiay242@gmail.com','2018'),
+('omar','siit','omar22@gmail.com','1000');
+
+select id,nom,prenom
+from utilisateur
+order by id asc
+limit 3;
