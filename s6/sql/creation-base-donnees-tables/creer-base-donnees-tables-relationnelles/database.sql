@@ -46,4 +46,12 @@ values
 select id,nom,prenom
 from utilisateur
 order by id asc
-limit 3;
+limit 3;\insert into blog_n1.articles(titre,contenue,categorie_id,auteur_id)
+values 
+('UI / UX','Design UI/UX',2,3),
+('devloppment','devvvevevevev',1,2);
+select * from articles
+join categories on articles.categorie_id = categories.id;
+select * from articles
+join auteurs on articles.auteur_id = auteurs.id;
+
