@@ -55,3 +55,23 @@ join categories on articles.categorie_id = categories.id;
 select * from articles
 join auteurs on articles.auteur_id = auteurs.id;
 
+
+insert into blog_n1.articles(titre,contenue,categorie_id,auteur_id)
+values 
+('UI / UX','Design UI/UX',2,3),
+('devloppment','devvvevevevev',1,2);
+select 
+articles.id,
+articles.titre,
+articles.contenue,
+articles.date_creaction,
+auteurs.nom,
+auteurs.prenom
+from articles
+
+join categories on
+articles.categorie_id = categories.id
+
+join auteurs on
+ articles.auteur_id = auteurs.id;
+
